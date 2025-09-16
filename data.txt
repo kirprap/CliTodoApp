@@ -1,0 +1,7 @@
+TODO:
+- first task
+- second task
+IN_PROGRESS:
+- third task
+DONE:
+- fourth task
